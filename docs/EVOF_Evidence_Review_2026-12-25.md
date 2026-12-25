@@ -44,6 +44,6 @@ No workbook, simulator source, engine, or manual was changed. No production-read
 1. Identify the exact source commit/hash and deployment version behind the private 60-case lab.
 2. Re-run the B23 scenario against that identified source and the public 1.1 source, recording results separately.
 3. Retain the 51/56/60 evidence sets as separate until provenance and test scope are reconciled.
-4. Obtain human review of this document and a repository-wide confidentiality review before merging to `main` or updating the portfolio.
+4. Obtain human review of the published wording and a repository-wide confidentiality review before any subsequent portfolio update or functional release.
 
 **Disposition:** documentation-only review; EVOF-004 remains open.
